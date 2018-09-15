@@ -2,7 +2,7 @@
 
 ## Misc useful links
 
-Crafty:
+CraftyJS:
 
 * Main page: http://craftyjs.com/
 * Introduction: http://buildnewgames.com/introduction-to-crafty/
