@@ -2,6 +2,10 @@
 
 ## Misc useful links
 
+Displaying HTML pages from a github repo:
+
+* https://stackoverflow.com/q/8446218/
+
 CraftyJS:
 
 * Main page: http://craftyjs.com/
