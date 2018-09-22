@@ -9,6 +9,7 @@ Displaying HTML pages from a github repo:
 CraftyJS:
 
 * Main page: http://craftyjs.com/
+* API documentation: http://craftyjs.com/api/
 * Some tutorials:
   * http://buildnewgames.com/introduction-to-crafty/
   * http://craftyjs.com/getting-started/
