@@ -13,3 +13,4 @@ CraftyJS:
 * Some tutorials:
   * http://buildnewgames.com/introduction-to-crafty/
   * http://craftyjs.com/getting-started/
+* Misc links and useful stuff: [[CraftyMisc]]
