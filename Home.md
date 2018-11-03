@@ -10,6 +10,7 @@ CraftyJS:
 
 * Main page: http://craftyjs.com/
 * API documentation: http://craftyjs.com/api/
+* FAQ (draft): https://github.com/craftyjs/Crafty/wiki/Crafty-FAQ-(draft)
 * Some tutorials:
   * http://buildnewgames.com/introduction-to-crafty/
   * http://craftyjs.com/getting-started/
