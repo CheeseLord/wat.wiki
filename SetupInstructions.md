@@ -15,3 +15,13 @@ If the version in your package repo is not recent enough, then install from node
   export PATH="$HOME/.local/bin:$PATH"
   ```
 * Verify that `which npm` points to `~/.local/bin/npm`.
+
+### Set up linter for your checkout of the repo
+
+* cd into the root of your checkout
+* `npm install`
+
+### Run the linter
+
+* cd into the root of your checkout
+* `npm run lint`
