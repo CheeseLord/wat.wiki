@@ -47,6 +47,7 @@ Following is how Greg did this (Linux Mint 18.1 Serena):
   ```
   export PATH="$HOME/.local/bin:$PATH"
   ```
+  * Note that (I think) modifications to your `~/.profile` won't take effect until you next logout and log back in. Until then, you can re-`source` it in each terminal if you need the PATH changes.
 * Verify that `which npm` points to `~/.local/bin/npm`.
 
 ### Set up linter for your checkout of the repo
