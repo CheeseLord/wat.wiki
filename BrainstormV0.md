@@ -41,3 +41,6 @@ Massive UI overhaul:
   * Ideally allow separate inputs
   * Alternatively, maybe just allow choosing which square you move to in move-and-attack
   * Ditto move-and-interact, move-and-\<foo\>, move-and-\<bar\>
+* Achievements?
+* Saving state between sessions??? (How do cookies work?)
+  * Do we need a GDPR warning if we do cookies?
