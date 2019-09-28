@@ -6,6 +6,7 @@
 * Health bars
 * Display unit names
 * Rework all highlight colors
+* Better sprites
 
 Massive UI overhaul:
 
@@ -22,3 +23,11 @@ Massive UI overhaul:
   * Needs a goal
   * Needs enemies
   * Enemies need AI
+* Characters not all identical
+  * Different abilities
+  * Different speeds
+  * Different number of hit points
+* Fog of war
+* A way to move between levels
+  * Do characters persist?
+  * Do characters gain levels?
