@@ -46,3 +46,5 @@ Massive UI overhaul:
   * Do we need a GDPR warning if we do cookies?
     * Can we just link to someone else's disclaimer? https://xkcd.com/1998/ or some such?
     * Help, how is EU formed?
+* Combat taunts?
+* Interactable NPCs? Is there any gameplay outside of combat?
