@@ -48,3 +48,4 @@ Massive UI overhaul:
     * Help, how is EU formed?
 * Combat taunts?
 * Interactable NPCs? Is there any gameplay outside of combat?
+* Items???
