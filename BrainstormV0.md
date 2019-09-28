@@ -5,6 +5,7 @@
 * Finish hover-over highlights for actions
 * Health bars
 * Display unit names
+* Unit portraits?
 * Rework all highlight colors
 * Better sprites
 
