@@ -1,5 +1,9 @@
 # Wonderful Wat Wiki (WWW)
 
+## Planning
+
+[[BrainstormV0]]
+
 ## Misc useful links
 
 [[SetupInstructions]]
