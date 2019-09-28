@@ -21,6 +21,12 @@ Massive UI overhaul:
 
 * Hand-crafted level
   * Needs a goal
+    * Could be different on different levels
+    * Kill all enemies?
+    * Survive N turns?
+    * Reach a point?
+    * Escort an AI-controlled ally to a destination?
+    * "Capture the flag" / control point of interest / other more exotic things?
   * Needs enemies
   * Enemies need AI
 * Characters not all identical
