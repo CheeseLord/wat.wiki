@@ -30,4 +30,8 @@ Massive UI overhaul:
 * Fog of war
 * A way to move between levels
   * Do characters persist?
-  * Do characters gain levels?
+  * Do characters gain (experience) levels?
+* Ability to move then separately attack
+  * Ideally allow separate inputs
+  * Alternatively, maybe just allow choosing which square you move to in move-and-attack
+  * Ditto move-and-interact, move-and-<foo>, move-and-<bar>
