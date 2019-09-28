@@ -44,3 +44,5 @@ Massive UI overhaul:
 * Achievements?
 * Saving state between sessions??? (How do cookies work?)
   * Do we need a GDPR warning if we do cookies?
+    * Can we just link to someone else's disclaimer? https://xkcd.com/1998/ or some such?
+    * Help, how is EU formed?
